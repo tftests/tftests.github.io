@@ -1,19 +1,24 @@
 # tftests.github.io
 
-Lokaler Teststand für die private TFSystem-Hauptseite.
+Next.js-Teststand für die private TFSystem-Hauptseite.
 
 ## Scope
 
-- Static first version only.
-- Local LAN development before any external publication.
-- GitHub publication is not configured yet.
-- Content, logo, claims, legal pages, and external links are placeholders or drafts.
+- `create-next-app`-Baseline mit Next.js App Router und TypeScript.
+- Lokale LAN-Entwicklung vor jeder weiteren Veröffentlichung.
+- Gitea und GitHub Pages dienen als Repository-/Preview-Stufen.
+- Inhalte, Logo, Claims, rechtliche Angaben und externe Links bleiben vorläufig.
+
+## Commands
+
+```bash
+npm run dev
+npm run lint
+npm run build
+```
 
 ## Current structure
 
-- `index.html` — first static homepage shell
-- `styles.css` — dark industrial visual direction using TFSystem copper/white accents
-
-## Intended navigation
-
-TFSystem, Studien, Projekte, Produkte, AI/KI, Entwicklung, Content, Geschäftlich.
+- `src/app/page.tsx` — TFSystem landing page
+- `src/app/layout.tsx` — metadata and German document shell
+- `src/app/globals.css` — visual direction based on the TFSystem logo draft
