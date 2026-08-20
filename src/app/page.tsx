@@ -20,6 +20,9 @@ export default function Home() {
           {topics.map((topic) => <a key={topic.id} href={`#${topic.id}`}>{topic.title}</a>)}
           <a href="#geschaeftlich">Geschäftlich</a>
         </nav>
+        <a className="github-button" href="https://github.com/tftests/tftests.github.io" target="_blank" rel="noreferrer">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
       </header>
 
       <main id="top">
