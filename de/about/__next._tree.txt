@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/138lqmdfw6ch1.css","style"]
+:HC["/",""]
+:HL["/tfsystem-logo-small.webp","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"about","h":96,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"de","s":[]},"h":131184,"c":"$Q2"}]]
+0:{"b":"5cBqhsVQAkKWZnzbsNGgH","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
