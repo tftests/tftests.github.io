@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/2cfhmrgf2er73.css","style"]
+:HL["/_next/static/chunks/3s__5srjscqq1.css","style"]
 :HC["/",""]
 :HL["/tfsystem-logo-small.webp","image"]
 :HL["/tfsystem-logo.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"projects","h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":131184,"c":"$Q2"}]]
-0:{"b":"jPtN_V4f3lKgpiLzYTul0","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"6gwsDSp3_HPWbYojBL5GU","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
